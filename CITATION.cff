@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "kv-freight"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/kv-freight"
+url: "https://nimabuild.podu.dev/"
+abstract: "Scroll-driven product film for a freight group: one sticky viewport, scrubbed handling clip, giant typography and a live - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - kv-freight
